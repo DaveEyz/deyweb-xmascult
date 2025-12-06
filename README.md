@@ -1,15 +1,15 @@
-# XMAS CULT - Community Takeover
+# XMAS CULT - The Festive Meme Coin
 
-A festive, brutalist-style Solana token landing page with Christmas theme and real-time stats.
+A brutalist, Christmas-themed Solana token landing page with video vault and live chart integration.
 
 ## Features
 
-- 🎄 **Festive Design** - Christmas-themed brutalist UI
-- ❄️ **Snowflake Animation** - Animated snowflakes falling
-- 📊 **Real-time Stats** - Live market cap, price, and liquidity from DexScreener API
-- 📈 **Live Chart** - Embedded DexScreener chart
-- 🎨 **Brutalist Aesthetic** - Bold borders and shadows
+- 🎄 **Christmas Theme** - Festive red and green colors with snowflake animations
+- 🎬 **Video Vault** - Three promotional videos (buy, chill, diamond-hands)
+- 📊 **Live Chart** - Real-time DexScreener chart embedded
+- 🎨 **Brutalist Design** - Bold borders, chunky shadows, cartoon fonts
 - 📱 **Fully Responsive** - Works on all devices
+- 🤝 **Community Takeover** - Highlights the community-led project
 
 ## Tech Stack
 
@@ -34,6 +34,8 @@ npm install
 npm run dev
 ```
 
+Visit `http://localhost:5173` (or the port shown in terminal)
+
 ### Build
 
 ```bash
@@ -42,24 +44,29 @@ npm run build
 
 ## Configuration
 
-### Images Required
+All settings are in the `CONFIG` object at the top of `src/App.jsx`:
 
-Add these images to the `public/` folder:
-- `image_5e77db.jpg` - Main logo/hero image
-- `image_60a258.png` - Franklin turtle image
-- `image_609fac.jpg` - Franklin banner image
+```javascript
+const CONFIG = {
+  name: "XMAS CULT",
+  symbol: "$XMAS",
+  address: "9BYVxhYF4tWSRVyJUBSVC8PaAhuuiCiAbmfy4hUApump",
+  supply: "1,000,000,000",
+  telegram: "https://t.me/XMAS_SOL_CTO",
+  twitter: "https://x.com/i/communities/1997196713358954743",
+  dexScreener: "https://dexscreener.com/solana/H6uxY1HgGXUQ82qKbiD6ozAnZA2ot3g6r9k71GuVaqdY",
+  pump: "https://pump.fun/coin/9BYVxhYF4tWSRVyJUBSVC8PaAhuuiCiAbmfy4hUApump"
+};
+```
 
-### Contract Address
+## Assets
 
-Update the contract address in `src/App.jsx`:
-- Find `copyToClipboard('9BYVxhYF4tWSRVyJUBSVC8PaAhuuiCiAbmfy4hUApump')`
-- Replace with your actual contract address
-
-### DexScreener Pair
-
-Update the pair address in `src/App.jsx`:
-- Find `const pairAddress = 'H6uxY1HgGXUQ82qKbiD6ozAnZA2ot3g6r9k71GuVaqdY'`
-- Replace with your actual pair address
+Required assets in `public/` folder:
+- `xmas-cult-logo.jpg` - Logo for header
+- `xmas-cult.jpg` - Main hero image
+- `buy.mp4` - Buy video
+- `chill.mp4` - Chill video
+- `diamond-hands.mp4` - Diamond hands video
 
 ## Customization
 
